@@ -17,17 +17,17 @@ const ai = new GoogleGenAI({
   },
 });
 const question =
-  process.argv[2] ?? "What is the cost of Paneer Roll at Namaste Eats?";
+  process.argv[2] ?? "What is the cost of Paneer Roll at DesiBites?";
 
 const menuTool = {
   name: "getMenu",
-  description: "Get current menu items and prices in paise for Namaste Eats.",
+  description: "Get current menu items and prices in paise for DesiBites.",
   parameters: { type: Type.OBJECT, properties: {} },
 };
 
 const config = {
   systemInstruction:
-    "Answer questions about Namaste Eats Restaurant. Use getMenu for menu and price questions. Convert pricePaise to rupees by dividing by 100.",
+    "Answer questions about DesiBites Restaurant. Use getMenu for menu and price questions. Convert pricePaise to rupees by dividing by 100.",
 };
 
 async function ask() {

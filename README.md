@@ -1,7 +1,7 @@
-﻿# Namaste Eats AI Agent
+﻿# DesiBites AI Agent
 
 A Node.js command-line assistant that uses Gemini to answer questions about
-the Namaste Eats menu and prices.
+the DesiBites menu and prices.
 
 ## Getting started
 
